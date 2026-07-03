@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="luxe">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>Aura — Personal Finance OS</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💎</text></svg>">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/components.css">
+</head>
+<body>
+<div id="app" class="app">
+
+  <!-- ======== Sidebar ======== -->
+  <aside class="sidebar" id="sidebar">
+    <div class="sidebar-brand">
+      <div class="brand-gem">💎</div>
+      <div class="brand-text">
+        <span class="brand-name">Aura</span>
+        <span class="brand-sub">Finance OS</span>
+      </div>
+    </div>
+    <nav class="sidebar-nav" id="nav"></nav>
+    <div class="sidebar-footer">
+      <div class="theme-dots" id="theme-dots" role="radiogroup" aria-label="Theme"></div>
+      <button class="btn btn-ghost btn-sm w-100" id="btn-lock" title="Keyboard shortcuts (?)">⌨ Shortcuts</button>
+    </div>
+  </aside>
+  <div class="sidebar-scrim" id="sidebar-scrim"></div>
+
+  <!-- ======== Main ======== -->
+  <div class="main">
+    <header class="topbar glass">
+      <button class="icon-btn hamburger" id="btn-menu" aria-label="Menu">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+      <h1 class="page-title" id="page-title">Dashboard</h1>
+
+      <div class="topbar-center">
+        <div id="date-filter-root"></div>
+      </div>
+
+      <div class="topbar-actions">
+        <button class="icon-btn" id="btn-search" title="Search (Ctrl+K)" aria-label="Search">
+          <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        </button>
+        <button class="icon-btn" id="btn-undo" title="Undo (Ctrl+Z)" aria-label="Undo" disabled>
+          <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 14 4 9l5-5"/><path d="M4 9h10a6 6 0 0 1 0 12h-3"/></svg>
+        </button>
+        <button class="icon-btn" id="btn-redo" title="Redo (Ctrl+Shift+Z)" aria-label="Redo" disabled>
+          <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 14 5-5-5-5"/><path d="M20 9H10a6 6 0 0 0 0 12h3"/></svg>
+        </button>
+        <button class="icon-btn" id="btn-history" title="Activity history" aria-label="History">
+          <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>
+        </button>
+      </div>
+    </header>
+
+    <main class="content" id="page"></main>
+  </div>
+
+  <!-- Floating action button -->
+  <div class="fab-wrap" id="fab-wrap">
+    <div class="fab-menu" id="fab-menu"></div>
+    <button class="fab" id="fab" aria-label="Add transaction (N)" title="Add (N)">
+      <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>
+    </button>
+  </div>
+
+  <div id="modal-root"></div>
+  <div id="toast-root" class="toast-root" aria-live="polite"></div>
+  <div id="search-root"></div>
+</div>
+
+<script src="vendor/chart.umd.js"></script>
+<script src="vendor/sortable.min.js"></script>
+<script src="js/utils.js"></script>
+<script src="js/store.js"></script>
+<script src="js/undo.js"></script>
+<script src="js/datefilter.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/charts.js"></script>
+<script src="js/search.js"></script>
+<script src="js/pages/dashboard.js"></script>
+<script src="js/pages/transactions.js"></script>
+<script src="js/pages/import.js"></script>
+<script src="js/pages/budgets.js"></script>
+<script src="js/pages/cards.js"></script>
+<script src="js/pages/goals.js"></script>
+<script src="js/pages/bills.js"></script>
+<script src="js/pages/subscriptions.js"></script>
+<script src="js/pages/analytics.js"></script>
+<script src="js/pages/reports.js"></script>
+<script src="js/pages/settings.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
